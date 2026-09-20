@@ -6,7 +6,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-yakhyo-black.svg?logo=github)](https://github.com/yakhyo)
 
 > [!TIP]  
-> The models and functionality in this repository are **integrated into [UniFace](https://github.com/yakhyo/uniface)** — an all-in-one face analysis toolkit.  
+> The models and functionality in this repository are **integrated into [UniFace](https://github.com/yakhyo/uniface)**, a unified face analysis library for Python.  
 > [![PyPI Version](https://img.shields.io/pypi/v/uniface.svg)](https://pypi.org/project/uniface/) [![GitHub Stars](https://img.shields.io/github/stars/yakhyo/uniface)](https://github.com/yakhyo/uniface/stargazers) [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 
@@ -19,6 +19,7 @@ ONNX weights exported from official PyTorch weights. Download via `bash download
 | Model  | Dataset    | IJBB TAR@FAR=0.01% | IJBC TAR@FAR=0.01% | Size   | Download |
 | ------ | ---------- | ------------------ | ------------------ | ------ | -------- |
 | IR-18  | WebFace4M  | 93.03              | 94.99              | 92 MB  | [Link](https://github.com/yakhyo/adaface-onnx/releases/download/weights/adaface_ir_18.onnx) |
+| IR-50  | WebFace4M  | 95.44              | 96.98              | 166 MB | [Link](https://github.com/yakhyo/adaface-onnx/releases/download/weights/adaface_ir_50.onnx) |
 | IR-101 | WebFace12M | -                  | 97.66              | 249 MB | [Link](https://github.com/yakhyo/adaface-onnx/releases/download/weights/adaface_ir_101.onnx) |
 
 Face detector: **SCRFD-10G** (16 MB) - [Download](https://github.com/yakhyo/adaface-onnx/releases/download/weights/det_10g.onnx)

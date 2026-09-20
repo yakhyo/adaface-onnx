@@ -18,6 +18,9 @@ curl -L "${BASE_URL}/det_10g.onnx" -o "${WEIGHTS_DIR}/det_10g.onnx"
 echo "Downloading AdaFace IR-18 (adaface_ir_18.onnx)..."
 curl -L "${BASE_URL}/adaface_ir_18.onnx" -o "${WEIGHTS_DIR}/adaface_ir_18.onnx"
 
+echo "Downloading AdaFace IR-50 (adaface_ir_50.onnx)..."
+curl -L "${BASE_URL}/adaface_ir_50.onnx" -o "${WEIGHTS_DIR}/adaface_ir_50.onnx"
+
 echo "Downloading AdaFace IR-101 (adaface_ir_101.onnx)..."
 curl -L "${BASE_URL}/adaface_ir_101.onnx" -o "${WEIGHTS_DIR}/adaface_ir_101.onnx"
 
